@@ -1,0 +1,22 @@
+# env
+venv/
+ENV/
+env/
+.venv/
+
+# pyCharm file
+.idea/
+
+# python compilation
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# temp file
+*.swp
+*.swo
+.DS_Store
+
+# sys file
+Thumbs.db
